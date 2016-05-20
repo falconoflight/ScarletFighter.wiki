@@ -21,5 +21,5 @@ if no second player start
 
 
 ## Struct Character Handler
-
+references everywhere
 
