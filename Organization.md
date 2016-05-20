@@ -1,5 +1,25 @@
 # Main 
+Game Mode Global var
 
-## settings
+## Menu
+### Options
+links to profile
+### Replay
+### Achievements
+Game Mode Global Var
 
-## state machine
+## State Machine
+### Stage
+BG
+Music
+### PLayer
+Profile links to options
+### AI
+if no second player start
+
+
+
+
+## Struct Character Handler
+
+
