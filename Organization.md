@@ -10,8 +10,8 @@ Game Mode Global Var
 
 ## State Machine
 ### Stage
-BG
-Music
+*BG
+*Music
 ### PLayer
 Profile links to options
 ### AI
