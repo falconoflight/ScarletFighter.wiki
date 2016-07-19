@@ -1,18 +1,18 @@
-Game Design Objective
+#Game Design Objective
 
-Level Design
+#Level Design
 
-Technical Scenes
+#Technical Scenes
 
 
-Controls/Input
+#Controls/Input
 
-Touch
 
-Classes/CCBs
 
-Scenes 
+#Classes/CCBs
 
-Nodes/Sprites 
+#Scenes 
 
-MVP Milestones Week 1 
+#Nodes/Sprites 
+
+#MVP Milestones
